@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="background" x1="14" y1="8" x2="112" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6D83F5"/>
+      <stop offset="1" stop-color="#20B7A7"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="36" y1="77" x2="93" y2="127" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#DCE6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#background)"/>
+  <circle cx="64" cy="50" r="24" fill="#F4C7A1"/>
+  <path d="M40 48c0-17 10-29 25-29 14 0 24 11 24 27-6-2-12-7-15-13-7 8-18 13-34 15Z" fill="#25324B"/>
+  <path d="M24 128c2-24 18-40 40-40s38 16 40 40H24Z" fill="url(#shirt)"/>
+  <path d="M52 82h24l-4 18-8 9-8-9-4-18Z" fill="#E8AE86"/>
+  <circle cx="55" cy="52" r="2" fill="#25324B"/>
+  <circle cx="73" cy="52" r="2" fill="#25324B"/>
+  <path d="M57 63c4 4 10 4 14 0" stroke="#A65F55" stroke-linecap="round" stroke-width="2.5"/>
+</svg>
